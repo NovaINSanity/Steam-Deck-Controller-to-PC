@@ -29,7 +29,6 @@ it will also install a Xbox 360 controller emulator to your PC this will come in
 
 otherwise once it is done and waiting for a connecion now just go to your steam deck and turn it on and it should connect, to disconnect from your PC and re-gain steam deck controls you press the three dots button (...)
 
-Here's a youtube tutorial if you perfer that: 
-
+Here's a youtube tutorial if you perfer that: https://youtu.be/L5iYV8EOR48
 
 otherwise enjoy!
